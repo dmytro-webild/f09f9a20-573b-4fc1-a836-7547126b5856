@@ -6,7 +6,7 @@ import ContactText from '@/components/sections/contact/ContactText';
 import FaqBase from '@/components/sections/faq/FaqBase';
 import FeatureCardSix from '@/components/sections/feature/FeatureCardSix';
 import FooterBase from '@/components/sections/footer/FooterBase';
-import HeroOverlayTestimonial from '@/components/sections/hero/HeroOverlayTestimonial';
+import HeroBillboardTestimonial from '@/components/sections/hero/HeroBillboardTestimonial';
 import MediaAbout from '@/components/sections/about/MediaAbout';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
@@ -50,9 +50,11 @@ export default function LandingPage() {
   </div>
 
   <div id="home" data-section="home">
-      <HeroOverlayTestimonial
+      <HeroBillboardTestimonial
       title="Where Great Coffee Meets Great Moments"
       description="Experience handcrafted coffee, delicious light meals, and a peaceful atmosphere in the heart of Heatherlands, George."
+      background={{
+        variant: "radial-gradient"}}
       testimonials={[
         {
           name: "Regina F.",          handle: "@ReginaF",          testimonial: "Lovely little café inside the Eden Medi Spa. The coffee and snacks are delicious.",          rating: 5,
@@ -71,6 +73,7 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/business-professional-portrait-confident-young-woman-office-blouse-turn-head-smiling-self-assured-standing-white-wall_176420-34299.jpg",          imageAlt: "Business professional. Portrait of confident young woman"},
       ]}
       testimonialRotationInterval={5000}
+      useInvertedBackground={false}
       buttons={[
         {
           text: "View Menu",          href: "#menu"},
@@ -79,8 +82,7 @@ export default function LandingPage() {
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ea6qQetsFdiXTeq6Gq56ICQlhd/uploaded-1780404793414-ha809icp.jpg"
       imageAlt="Fresh cappuccino with latte art and a cozy café setting"
-      showBlur={true}
-      textPosition="bottom"
+      mediaAnimation="none"
     />
   </div>
 
