@@ -73,7 +73,7 @@ export default function LandingPage() {
           handle: "@ReginaF",
           testimonial: "Lovely little café inside the Eden Medi Spa. The coffee and snacks are delicious.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-stylish-pretty-young-woman-look-professional-cross-hands-chest-smiling-confident-camera-wear-glasses-standing-near-reception-office-hall-discuss-business_197531-22165.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-stylish-pretty-young-woman-look-professional-cross-hands-chest-smiling-confident-camera-wear-glasses-standing-near-reception-office-hall-discuss-business_197531-22165.jpg?_wi=1",
           imageAlt: "Regina F. avatar",
         },
         {
@@ -81,7 +81,7 @@ export default function LandingPage() {
           handle: "@ConradS",
           testimonial: "Great little quiet spot for anyone after a delicious cappuccino.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-businessman-conference-room-thinking-about-future_482257-25787.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-businessman-conference-room-thinking-about-future_482257-25787.jpg?_wi=1",
           imageAlt: "Conrad S. avatar",
         },
         {
@@ -120,7 +120,7 @@ export default function LandingPage() {
           href: "#visit-us",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/close-up-barista-with-coffee-beans_23-2148865559.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/close-up-barista-with-coffee-beans_23-2148865559.jpg?_wi=1"
       imageAlt="Fresh cappuccino with latte art and a cozy café setting"
       showBlur={true}
       textPosition="bottom"
@@ -213,19 +213,19 @@ export default function LandingPage() {
         {
           title: "Friendly Service",
           description: "Experience warm hospitality and attentive staff who are always happy to make your visit special.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-barista-with-coffee-beans_23-2148865559.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-barista-with-coffee-beans_23-2148865559.jpg?_wi=2",
           imageAlt: "woman smiling portrait diverse",
         },
         {
           title: "Peaceful Atmosphere",
           description: "A quiet and cozy café environment, perfect for relaxing, focused work, or casual catch-ups.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-stylish-pretty-young-woman-look-professional-cross-hands-chest-smiling-confident-camera-wear-glasses-standing-near-reception-office-hall-discuss-business_197531-22165.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-stylish-pretty-young-woman-look-professional-cross-hands-chest-smiling-confident-camera-wear-glasses-standing-near-reception-office-hall-discuss-business_197531-22165.jpg?_wi=2",
           imageAlt: "woman smiling portrait diverse",
         },
         {
           title: "Convenient Location",
           description: "Situated inside Eden Medi Spa in Heatherlands, offering easy access and a serene escape.",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-businessman-conference-room-thinking-about-future_482257-25787.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-businessman-conference-room-thinking-about-future_482257-25787.jpg?_wi=2",
           imageAlt: "woman smiling portrait diverse",
         },
       ]}
